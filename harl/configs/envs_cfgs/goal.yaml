@@ -1,0 +1,18 @@
+scenario: Goal-v0-v0
+overrides:
+  device:
+    torch_threads: 4
+  train:
+    n_rollout_threads: 3
+    num_env_steps: 600000
+    warmup_steps: 5000
+    train_interval: 20
+    eval_interval: 1000
+    use_proper_time_limits: False
+  eval:
+    eval_episodes: 50
+  algo:
+    eta: 10.0
+    latent_dis: 8
+    linear_decay_step: 100000
+    step2_dis_noise: 0.0

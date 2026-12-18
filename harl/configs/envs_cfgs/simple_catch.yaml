@@ -1,0 +1,16 @@
+scenario: simple_catch
+overrides:
+  device:
+    torch_threads: 4
+  train:
+    n_rollout_threads: 10
+    num_env_steps: 1000000
+    warmup_steps: 2000
+    train_interval: 50
+    eval_interval: 2000
+  eval:
+    eval_episodes: 50
+  algo:
+    eta: 4.0
+    latent_dis: 6
+    linear_decay_step: 150000

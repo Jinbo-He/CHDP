@@ -1,0 +1,16 @@
+scenario: Hard_Goal-v0-v0
+overrides:
+  device:
+    torch_threads: 6
+  train:
+    n_rollout_threads: 3
+    num_env_steps: 600000
+    warmup_steps: 5000
+    train_interval: 50
+    eval_interval: 2000
+    use_proper_time_limits: False
+  eval:
+    eval_episodes: 75
+  algo:
+    expl_noise: 0.2
+    linear_decay_step: 100000
